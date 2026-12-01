@@ -1,0 +1,21 @@
+.profile-banner { color: white; background: linear-gradient(130deg, #245c43, #367451); }
+.profile-banner > p:last-child { color: rgba(255,255,255,.82); }
+.profile-intro { display: grid; grid-template-columns: minmax(260px, .82fr) 1.18fr; gap: clamp(28px, 6vw, 76px); align-items: center; padding-block: 80px 92px; }
+.profile-portrait { position: relative; max-width: 410px; margin-inline: auto; }
+.profile-portrait img { width: 100%; height: auto; max-height: 600px; object-fit: contain; border-radius: 9px; background: #eee; box-shadow: 16px 16px 0 #e9eddf; }
+.portrait-label { position: absolute; right: -14px; bottom: 18px; padding: 9px 14px; color: var(--green-dark); background: #fffefa; border-radius: 4px; box-shadow: 0 5px 18px rgba(0,0,0,.1); font-size: 11px; font-weight: 700; }
+.bio-card { padding: 15px 0; }
+.bio-lead { max-width: 510px; color: var(--muted); }
+.bio-list { margin: 25px 0; border-top: 1px solid var(--line); }
+.bio-list div { display: grid; grid-template-columns: minmax(115px, .75fr) 1fr; gap: 18px; padding: 12px 0; border-bottom: 1px solid var(--line); }
+.bio-list dt { color: var(--muted); font-size: 13px; }
+.bio-list dd { margin: 0; font-weight: 700; }
+.dream-note { margin: 24px 0 0; padding: 15px 18px; color: var(--green-dark); background: #f5f2e7; border-left: 3px solid var(--gold); font-family: var(--serif); font-style: italic; }
+.memories { padding-block: 12px 95px; }
+.photo-grid { columns: 3 250px; column-gap: 18px; }
+.photo-post { display: inline-block; width: 100%; margin: 0 0 18px; overflow: hidden; break-inside: avoid; background: #fff; border: 1px solid var(--line); border-radius: 7px; }
+.photo-post img { width: 100%; height: auto; background: #f1f0eb; }
+.photo-post figcaption { display: flex; align-items: center; gap: 10px; padding: 12px 14px; color: #55655b; font-size: 12px; }
+.photo-post figcaption span { display: grid; width: 25px; height: 25px; place-items: center; color: var(--green); background: #edf1e9; border-radius: 50%; font-size: 9px; font-weight: 700; }
+@media (max-width: 700px) { .profile-intro { grid-template-columns: 1fr; padding-block: 56px 70px; } .profile-portrait { width: min(360px, 90%); } }
+@media (max-width: 500px) { .photo-grid { columns: 2 140px; column-gap: 10px; } .photo-post { margin-bottom: 10px; } .photo-post figcaption { padding: 9px; font-size: 10px; } }

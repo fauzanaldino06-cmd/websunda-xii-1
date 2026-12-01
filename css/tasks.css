@@ -1,0 +1,35 @@
+.wayang-banner { color: white; background: linear-gradient(125deg, #473b2c, #9a6d38); }
+.pedaran-banner { color: white; background: linear-gradient(125deg, #285745, #739267); }
+.task-layout { display: grid; grid-template-columns: minmax(260px, .8fr) 1.2fr; gap: clamp(28px, 5vw, 68px); align-items: start; padding-block: 72px 100px; }
+.task-art { position: sticky; top: 105px; }
+.task-art img { width: 100%; height: auto; object-fit: contain; background: #f0eee7; border-radius: 8px; }
+.task-art .wayang-photo { max-height: 440px; }
+.task-art .punakawan-photo { max-height: 270px; margin-top: 14px; }
+.task-art p { margin: 10px 0; color: var(--muted); font-size: 12px; }
+.task-content { min-width: 0; }
+.compact-heading { margin-bottom: 22px; }
+.compact-heading h2 { font-size: clamp(28px, 4vw, 36px); }
+.story-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 13px; }
+.story-card { min-height: 180px; padding: 20px; background: #f8f7f1; border: 1px solid var(--line); border-radius: 8px; }
+.story-card h3 { margin: 0 0 10px; color: var(--green-dark); font: 600 21px var(--serif); }
+.story-card p { margin: 0; color: #53645a; font-size: 13px; white-space: pre-wrap; overflow-wrap: anywhere; }
+.pedaran-note { margin-bottom: 0; }
+.video-panel { display: grid; gap: 8px; margin-top: 36px; padding: 22px; background: #f3f2e9; border-radius: 8px; }
+.video-panel h3 { margin: 3px 0; font: 600 23px var(--serif); }
+.video-panel > div:first-child > p:last-child { margin: 0; color: var(--muted); font-size: 12px; }
+.youtube-link { width: fit-content; color: var(--green); font-size: 12px; font-weight: 700; }
+.youtube-link:hover { color: var(--green-dark); }
+.video-message { margin: 0; color: var(--muted); font-size: 12px; }
+.video-frame { position: relative; width: 100%; margin-top: 9px; overflow: hidden; aspect-ratio: 16 / 9; background: #17231d; border-radius: 6px; }
+.video-frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.pedaran-photos { padding-block: 68px 52px; }
+.assignment-gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; align-items: start; }
+.assignment-gallery figure { margin: 0; padding: 12px; background: #f6f4eb; border: 1px solid var(--line); border-radius: 8px; }
+.assignment-gallery a { display: block; }
+.assignment-gallery img { width: 100%; height: auto; object-fit: contain; background: #fff; }
+.assignment-gallery figcaption { padding: 11px 3px 0; color: var(--muted); font-size: 12px; }
+.pedaran-lower { display: grid; grid-template-columns: minmax(260px, .8fr) 1.2fr; gap: clamp(28px, 5vw, 68px); align-items: start; padding-block: 0 100px; }
+.tradisi-strip { display: grid; gap: 14px; }
+.tradisi-strip img { width: 100%; height: auto; object-fit: contain; border-radius: 7px; }
+@media (max-width: 760px) { .task-layout, .pedaran-lower { grid-template-columns: 1fr; padding-block: 50px 70px; } .task-art { position: static; display: grid; grid-template-columns: 1fr 1fr; gap: 12px; align-items: start; } .task-art .punakawan-photo { margin-top: 0; } .task-art p { grid-column: 1 / -1; } }
+@media (max-width: 560px) { .assignment-gallery { grid-template-columns: 1fr; } .task-art, .story-grid { grid-template-columns: 1fr; } .task-art p { grid-column: auto; } .video-panel { padding: 16px; } }
